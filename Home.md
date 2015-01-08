@@ -9,4 +9,6 @@ These apps must be installed on your system for this to work. With the exception
 Change the following line to point to the directory where you have facebook.py installed on your machine:
 FACEBOOK_PY_DIR=/root/sootyandsweep
 
+To run the script type ./sooty from within the directory you have installed the script.
+
 Further pentesting apps to be added in future releases.
